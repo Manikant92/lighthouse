@@ -1,0 +1,84 @@
+[
+  {
+    "step_id": "resolve",
+    "title": "Resolving target table  acme_nexus_analytics.ANALYTICS.MARTS.fact_orders",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:10.651782",
+    "payload": null
+  },
+  {
+    "step_id": "resolve",
+    "title": "Loaded fact_orders (owner: admin, tier: Tier1)",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:10.652188",
+    "payload": null
+  },
+  {
+    "step_id": "lineage",
+    "title": "Walking lineage downstream (depth 3)\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:10.652207",
+    "payload": null
+  },
+  {
+    "step_id": "lineage",
+    "title": "Found 3 downstream tables across 4 edges",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:11.731075",
+    "payload": {
+      "downstream_count": 3
+    }
+  },
+  {
+    "step_id": "enrich",
+    "title": "Fetching ownership/tier/tags for each hop\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:11.731243",
+    "payload": null
+  },
+  {
+    "step_id": "enrich",
+    "title": "Enriched 4 tables",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:12.017334",
+    "payload": null
+  },
+  {
+    "step_id": "classify",
+    "title": "Classified impact: 1 critical \u00b7 2 important \u00b7 0 normal",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:12.017519",
+    "payload": null
+  },
+  {
+    "step_id": "owners",
+    "title": "Grouped 3 impacted tables under 2 owner(s)",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:12.017595",
+    "payload": null
+  },
+  {
+    "step_id": "draft",
+    "title": "Drafting copy-paste Slack message via gpt-4o-mini\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:12.017611",
+    "payload": null
+  },
+  {
+    "step_id": "draft",
+    "title": "Slack message drafted",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:15.887002",
+    "payload": null
+  }
+]

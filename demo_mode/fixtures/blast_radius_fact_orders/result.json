@@ -1,0 +1,302 @@
+{
+  "investigation_type": "blast-radius",
+  "target_fqn": "acme_nexus_analytics.ANALYTICS.MARTS.fact_orders",
+  "target_kind": "table",
+  "summary": "3 downstream tables, 1 critical · 2 important across 2 owners",
+  "narrative": "### Heads-Up: Change to `acme_nexus_analytics.ANALYTICS.MARTS.fact_orders`\n\nPlease note the upcoming change to `fact_orders` which will impact the following tables:\n\n🔴 **Critical Impact**  \n@shailesh.parmar — `customer_metrics`, `product_performance`\n\n🟠 **Important Impact**  \n@2307864143 — `executive_sales_summary`",
+  "confidence": "high",
+  "lineage": {
+    "nodes": [
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__STAGING__stg_orders",
+        "fqn": "acme_nexus_analytics.ANALYTICS.STAGING.stg_orders",
+        "name": "stg_orders",
+        "entity_type": "table",
+        "service": null,
+        "database": null,
+        "schema_name": null,
+        "owner": null,
+        "tier": null,
+        "tags": [],
+        "suspect": false,
+        "criticality": null,
+        "is_target": false,
+        "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_orders",
+        "depth": 0
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__STAGING__stg_customers",
+        "fqn": "acme_nexus_analytics.ANALYTICS.STAGING.stg_customers",
+        "name": "stg_customers",
+        "entity_type": "table",
+        "service": null,
+        "database": null,
+        "schema_name": null,
+        "owner": null,
+        "tier": null,
+        "tags": [],
+        "suspect": false,
+        "criticality": null,
+        "is_target": false,
+        "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_customers",
+        "depth": 0
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__STAGING__stg_products",
+        "fqn": "acme_nexus_analytics.ANALYTICS.STAGING.stg_products",
+        "name": "stg_products",
+        "entity_type": "table",
+        "service": null,
+        "database": null,
+        "schema_name": null,
+        "owner": null,
+        "tier": null,
+        "tags": [],
+        "suspect": false,
+        "criticality": null,
+        "is_target": false,
+        "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_products",
+        "depth": 0
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__METRICS__customer_metrics",
+        "fqn": "acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics",
+        "name": "customer_metrics",
+        "entity_type": "table",
+        "service": "acme_nexus_analytics",
+        "database": "ANALYTICS",
+        "schema_name": "METRICS",
+        "owner": "shailesh.parmar",
+        "tier": "Gold",
+        "tags": [
+          "BusinessDomain.Engineering",
+          "BusinessDomain.Finance",
+          "BusinessDomain.HR",
+          "BusinessGlossary.FOO",
+          "DataSensitivity.Confidential",
+          "DataSensitivity.Highly Confidential",
+          "DataTier.Gold",
+          "GovernanceStatus.Governed",
+          "GovernanceStatus.In-Transition",
+          "PII.EmailRename",
+          "Tier.Tier1"
+        ],
+        "suspect": false,
+        "criticality": "critical",
+        "is_target": false,
+        "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics",
+        "depth": 0
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__METRICS__product_performance",
+        "fqn": "acme_nexus_analytics.ANALYTICS.METRICS.product_performance",
+        "name": "product_performance",
+        "entity_type": "table",
+        "service": "acme_nexus_analytics",
+        "database": "ANALYTICS",
+        "schema_name": "METRICS",
+        "owner": "shailesh.parmar",
+        "tier": null,
+        "tags": [
+          "BusinessDomain.Engineering"
+        ],
+        "suspect": false,
+        "criticality": "important",
+        "is_target": false,
+        "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.product_performance",
+        "depth": 0
+      },
+      {
+        "id": "acme_nexus_redshift__enterprise_dw__public__executive_sales_summary",
+        "fqn": "acme_nexus_redshift.enterprise_dw.public.executive_sales_summary",
+        "name": "executive_sales_summary",
+        "entity_type": "table",
+        "service": "acme_nexus_redshift",
+        "database": "enterprise_dw",
+        "schema_name": "public",
+        "owner": "2307864143",
+        "tier": "Tier5",
+        "tags": [
+          "Business_Glossary.Customer",
+          "DataSensitivity.Confidential",
+          "Tier.Tier5"
+        ],
+        "suspect": false,
+        "criticality": "important",
+        "is_target": false,
+        "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_redshift.enterprise_dw.public.executive_sales_summary",
+        "depth": 0
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__MARTS__fact_orders",
+        "fqn": "acme_nexus_analytics.ANALYTICS.MARTS.fact_orders",
+        "name": "fact_orders",
+        "entity_type": "table",
+        "service": "acme_nexus_analytics",
+        "database": "ANALYTICS",
+        "schema_name": "MARTS",
+        "owner": "admin",
+        "tier": "Tier1",
+        "tags": [
+          "DataSensitivity.Confidential",
+          "DataSensitivity.Highly Confidential",
+          "Tier.Tier1"
+        ],
+        "suspect": false,
+        "criticality": "critical",
+        "is_target": true,
+        "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.fact_orders",
+        "depth": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__MARTS__fact_orders->acme_nexus_analytics__ANALYTICS__METRICS__customer_metrics",
+        "source": "acme_nexus_analytics__ANALYTICS__MARTS__fact_orders",
+        "target": "acme_nexus_analytics__ANALYTICS__METRICS__customer_metrics",
+        "suspect": false,
+        "label": "down"
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__MARTS__fact_orders->acme_nexus_analytics__ANALYTICS__METRICS__product_performance",
+        "source": "acme_nexus_analytics__ANALYTICS__MARTS__fact_orders",
+        "target": "acme_nexus_analytics__ANALYTICS__METRICS__product_performance",
+        "suspect": false,
+        "label": "down"
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__METRICS__customer_metrics->acme_nexus_redshift__enterprise_dw__public__executive_sales_summary",
+        "source": "acme_nexus_analytics__ANALYTICS__METRICS__customer_metrics",
+        "target": "acme_nexus_redshift__enterprise_dw__public__executive_sales_summary",
+        "suspect": false,
+        "label": "down"
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__METRICS__product_performance->acme_nexus_redshift__enterprise_dw__public__executive_sales_summary",
+        "source": "acme_nexus_analytics__ANALYTICS__METRICS__product_performance",
+        "target": "acme_nexus_redshift__enterprise_dw__public__executive_sales_summary",
+        "suspect": false,
+        "label": "down"
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__STAGING__stg_orders->acme_nexus_analytics__ANALYTICS__MARTS__fact_orders",
+        "source": "acme_nexus_analytics__ANALYTICS__STAGING__stg_orders",
+        "target": "acme_nexus_analytics__ANALYTICS__MARTS__fact_orders",
+        "suspect": false,
+        "label": "up"
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__STAGING__stg_customers->acme_nexus_analytics__ANALYTICS__MARTS__fact_orders",
+        "source": "acme_nexus_analytics__ANALYTICS__STAGING__stg_customers",
+        "target": "acme_nexus_analytics__ANALYTICS__MARTS__fact_orders",
+        "suspect": false,
+        "label": "up"
+      },
+      {
+        "id": "acme_nexus_analytics__ANALYTICS__STAGING__stg_products->acme_nexus_analytics__ANALYTICS__MARTS__fact_orders",
+        "source": "acme_nexus_analytics__ANALYTICS__STAGING__stg_products",
+        "target": "acme_nexus_analytics__ANALYTICS__MARTS__fact_orders",
+        "suspect": false,
+        "label": "up"
+      }
+    ]
+  },
+  "cause_cards": [],
+  "impact_items": [
+    {
+      "fqn": "acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics",
+      "name": "customer_metrics",
+      "entity_type": "table",
+      "criticality": "critical",
+      "owner": "shailesh.parmar",
+      "tier": "Gold",
+      "tags": [
+        "BusinessDomain.Engineering",
+        "BusinessDomain.Finance",
+        "BusinessDomain.HR",
+        "BusinessGlossary.FOO",
+        "DataSensitivity.Confidential",
+        "DataSensitivity.Highly Confidential",
+        "DataTier.Gold",
+        "GovernanceStatus.Governed",
+        "GovernanceStatus.In-Transition",
+        "PII.EmailRename",
+        "Tier.Tier1"
+      ],
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics"
+    },
+    {
+      "fqn": "acme_nexus_redshift.enterprise_dw.public.executive_sales_summary",
+      "name": "executive_sales_summary",
+      "entity_type": "table",
+      "criticality": "important",
+      "owner": "2307864143",
+      "tier": "Tier5",
+      "tags": [
+        "Business_Glossary.Customer",
+        "DataSensitivity.Confidential",
+        "Tier.Tier5"
+      ],
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_redshift.enterprise_dw.public.executive_sales_summary"
+    },
+    {
+      "fqn": "acme_nexus_analytics.ANALYTICS.METRICS.product_performance",
+      "name": "product_performance",
+      "entity_type": "table",
+      "criticality": "important",
+      "owner": "shailesh.parmar",
+      "tier": null,
+      "tags": [
+        "BusinessDomain.Engineering"
+      ],
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.product_performance"
+    }
+  ],
+  "notifications": [
+    {
+      "owner": "shailesh.parmar",
+      "email": null,
+      "impacted_entities": [
+        "acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics",
+        "acme_nexus_analytics.ANALYTICS.METRICS.product_performance"
+      ],
+      "criticality": "critical",
+      "sandbox_url": "https://sandbox.open-metadata.org/users/shailesh.parmar"
+    },
+    {
+      "owner": "2307864143",
+      "email": null,
+      "impacted_entities": [
+        "acme_nexus_redshift.enterprise_dw.public.executive_sales_summary"
+      ],
+      "criticality": "important",
+      "sandbox_url": "https://sandbox.open-metadata.org/users/2307864143"
+    }
+  ],
+  "briefing_tables": [],
+  "heal_actions": [],
+  "citations": [
+    {
+      "n": 1,
+      "label": "Target: acme_nexus_analytics.ANALYTICS.MARTS.fact_orders",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.fact_orders"
+    },
+    {
+      "n": 2,
+      "label": "Impacted: acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics"
+    },
+    {
+      "n": 3,
+      "label": "Impacted: acme_nexus_redshift.enterprise_dw.public.executive_sales_summary",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_redshift.enterprise_dw.public.executive_sales_summary"
+    },
+    {
+      "n": 4,
+      "label": "Impacted: acme_nexus_analytics.ANALYTICS.METRICS.product_performance",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.product_performance"
+    }
+  ],
+  "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.fact_orders",
+  "generated_at": "2026-04-26T06:05:15.887137"
+}

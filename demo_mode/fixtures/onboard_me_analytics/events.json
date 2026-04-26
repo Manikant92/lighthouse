@@ -1,0 +1,90 @@
+[
+  {
+    "step_id": "resolve",
+    "title": "Resolving scope  acme_nexus_analytics.ANALYTICS",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:15.899025",
+    "payload": null
+  },
+  {
+    "step_id": "resolve",
+    "title": "Found 8 tables under database `acme_nexus_analytics.ANALYTICS`",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:17.889151",
+    "payload": null
+  },
+  {
+    "step_id": "enrich",
+    "title": "Fetching details for each table\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:17.889227",
+    "payload": null
+  },
+  {
+    "step_id": "enrich",
+    "title": "Enriched 8 tables",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:18.181146",
+    "payload": null
+  },
+  {
+    "step_id": "dq",
+    "title": "Counting data-quality tests per table\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:18.181200",
+    "payload": null
+  },
+  {
+    "step_id": "dq",
+    "title": "Mapped DQ tests across the catalog (18 relevant)",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:19.051303",
+    "payload": null
+  },
+  {
+    "step_id": "rank",
+    "title": "Ranked top 8 of 8 tables by importance",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:19.051429",
+    "payload": null
+  },
+  {
+    "step_id": "glossary",
+    "title": "Sampling glossary terms\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:19.051561",
+    "payload": null
+  },
+  {
+    "step_id": "glossary",
+    "title": "Picked 8 glossary terms",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:19.363601",
+    "payload": null
+  },
+  {
+    "step_id": "synth",
+    "title": "Drafting briefing with gpt-4o\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:19.363637",
+    "payload": null
+  },
+  {
+    "step_id": "synth",
+    "title": "Briefing complete",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:32.896678",
+    "payload": null
+  }
+]

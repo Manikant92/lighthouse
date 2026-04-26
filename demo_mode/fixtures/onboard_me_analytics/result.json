@@ -1,0 +1,171 @@
+{
+  "investigation_type": "onboard",
+  "target_fqn": "acme_nexus_analytics.ANALYTICS",
+  "target_kind": "database",
+  "summary": "8 tables · 5 owners · 3 with DQ tests",
+  "narrative": "## Overview\n\nWelcome to the `acme_nexus_analytics.ANALYTICS` database domain. This domain encompasses a total of 8 tables, each serving a unique purpose within the analytics framework. The tables are managed by 5 distinct owners[^1]. As a new data engineer, your role will involve understanding the structure, ownership, and data quality aspects of these tables to ensure seamless data operations.\n\n## Key Tables\n\n1. **fact_orders**\n   - **Owner**: admin[^2]\n   - **Tier**: Tier1[^2]\n   - **Description**: Order transactions with all dimensions denormalized for analysis[^2]\n   - **Columns**: 10[^2]\n   - **Data Quality Tests**: 1[^2]\n   - [View Table](https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.fact_orders)\n\n2. **dim_products**\n   - **Owner**: admin[^3]\n   - **Tier**: Tier1[^3]\n   - **Description**: Product hierarchy and attributes for PQR Inc.[^3]\n   - **Columns**: 9[^3]\n   - **Data Quality Tests**: 0[^3]\n   - [View Table](https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.dim_products)\n\n3. **customer_metrics**\n   - **Owner**: shailesh.parmar[^4]\n   - **Tier**: Gold[^4]\n   - **Description**: Pre-aggregated customer metrics for real-time dashboards[^4]\n   - **Columns**: 7[^4]\n   - **Data Quality Tests**: 0[^4]\n   - [View Table](https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics)\n\n4. **dim_customers**\n   - **Owner**: Nick Acosta[^5]\n   - **Tier**: Bronze[^5]\n   - **Description**: Sample dataset containing customer data[^5]\n   - **Columns**: 12[^5]\n   - **Data Quality Tests**: 1[^5]\n   - [View Table](https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.dim_customers)\n\n5. **stg_orders**\n   - **Owner**: Data Stewards: Financial[^6]\n   - **Tier**: Tier3[^6]\n   - **Description**: Staging orders - cleaned and standardized order transactions[^6]\n   - **Columns**: 9[^6]\n   - **Data Quality Tests**: 0[^6]\n   - [View Table](https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_orders)\n\n6. **stg_customers**\n   - **Owner**: test[^7]\n   - **Tier**: Unknown[^7]\n   - **Description**: Staging customers - standardized customer master data[^7]\n   - **Columns**: 7[^7]\n   - **Data Quality Tests**: 1[^7]\n   - [View Table](https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_customers)\n\n7. **product_performance**\n   - **Owner**: shailesh.parmar[^8]\n   - **Tier**: Unknown[^8]\n   - **Description**: Product sales performance metrics[^8]\n   - **Columns**: 7[^8]\n   - **Data Quality Tests**: 0[^8]\n   - [View Table](https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.product_performance)\n\n8. **stg_products**\n   - **Owner**: Unknown[^9]\n   - **Tier**: Bronze[^9]\n   - **Description**: Staging products - standardized product catalog[^9]\n   - **Columns**: 8[^9]\n   - **Data Quality Tests**: 0[^9]\n   - [View Table](https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_products)\n\n## Data Quality State\n\nOut of the 8 tables, 3 have at least one data quality test implemented[^10]. The overall data quality pass rate for these tests is 50.0%[^11]. This indicates that there is room for improvement in ensuring data integrity across the domain.\n\n## Glossary & Domain Concepts\n\nThe glossary for this domain includes terms such as 'BAR', 'Customer', 'FOO', 'Laboon', 'i oioi', 'Order', 'Term22', and 'Fear Your'[^12]. Understanding these terms is crucial for effective communication and data interpretation within the domain.\n\n## Recommended Reading Order\n\n1. Start with **fact_orders** and **dim_products** to understand the core transactional and dimensional data structures.\n2. Proceed to **customer_metrics** and **dim_customers** for insights into customer-related analytics.\n3. Review **stg_orders** and **stg_customers** to comprehend the staging processes.\n4. Finally, explore **product_performance** and **stg_products** for product-related analytics and staging.\n\n[^1]: Total distinct owners across all tables.\n[^2]: Details for `fact_orders`.\n[^3]: Details for `dim_products`.\n[^4]: Details for `customer_metrics`.\n[^5]: Details for `dim_customers`.\n[^6]: Details for `stg_orders`.\n[^7]: Details for `stg_customers`.\n[^8]: Details for `product_performance`.\n[^9]: Details for `stg_products`.\n[^10]: Tables with at least one DQ test.\n[^11]: Computable DQ pass rate.\n[^12]: Sample glossary terms.",
+  "confidence": "high",
+  "lineage": {
+    "nodes": [],
+    "edges": []
+  },
+  "cause_cards": [],
+  "impact_items": [],
+  "notifications": [],
+  "briefing_tables": [
+    {
+      "rank": 1,
+      "fqn": "acme_nexus_analytics.ANALYTICS.MARTS.fact_orders",
+      "name": "fact_orders",
+      "score": 11.9,
+      "owner": "admin",
+      "tier": "Tier1",
+      "description": "PQR Inc. - Order transactions with all dimensions denormalized for analysis",
+      "column_count": 10,
+      "row_count": null,
+      "test_count": 1,
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.fact_orders"
+    },
+    {
+      "rank": 2,
+      "fqn": "acme_nexus_analytics.ANALYTICS.MARTS.dim_products",
+      "name": "dim_products",
+      "score": 11.3,
+      "owner": "admin",
+      "tier": "Tier1",
+      "description": "Product hierarchy and attributes for PQR Inc.",
+      "column_count": 9,
+      "row_count": null,
+      "test_count": 0,
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.dim_products"
+    },
+    {
+      "rank": 3,
+      "fqn": "acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics",
+      "name": "customer_metrics",
+      "score": 11.08,
+      "owner": "shailesh.parmar",
+      "tier": "Gold",
+      "description": "[dbt] Pre-aggregated customer metrics for real-time dashboards",
+      "column_count": 7,
+      "row_count": null,
+      "test_count": 0,
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics"
+    },
+    {
+      "rank": 4,
+      "fqn": "acme_nexus_analytics.ANALYTICS.MARTS.dim_customers",
+      "name": "dim_customers",
+      "score": 8.06,
+      "owner": "Nick Acosta",
+      "tier": "Bronze",
+      "description": "This is a sample dataset..Bron: Corporate System CRM.Verwachte bijwerkingfrequentie: dagelijks.Verantwoordelijk beheerder: Commercial / Marketing.Kritiek niveau: Hoog (bevat klantdata).Data Owner: Commercial DirectorData Steward: Lead CRMTe",
+      "column_count": 12,
+      "row_count": null,
+      "test_count": 1,
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.dim_customers"
+    },
+    {
+      "rank": 5,
+      "fqn": "acme_nexus_analytics.ANALYTICS.STAGING.stg_orders",
+      "name": "stg_orders",
+      "score": 7.3,
+      "owner": "Data Stewards: Financial with some long test",
+      "tier": "Tier3",
+      "description": "[dbt] Staging orders - cleaned and standardized order transactions",
+      "column_count": 9,
+      "row_count": null,
+      "test_count": 0,
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_orders"
+    },
+    {
+      "rank": 6,
+      "fqn": "acme_nexus_analytics.ANALYTICS.STAGING.stg_customers",
+      "name": "stg_customers",
+      "score": 6.58,
+      "owner": "test",
+      "tier": null,
+      "description": "[dbt] Staging customers - standardized customer master data",
+      "column_count": 7,
+      "row_count": null,
+      "test_count": 1,
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_customers"
+    },
+    {
+      "rank": 7,
+      "fqn": "acme_nexus_analytics.ANALYTICS.METRICS.product_performance",
+      "name": "product_performance",
+      "score": 6.08,
+      "owner": "shailesh.parmar",
+      "tier": null,
+      "description": "[dbt] Product sales performance metrics",
+      "column_count": 7,
+      "row_count": null,
+      "test_count": 0,
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.product_performance"
+    },
+    {
+      "rank": 8,
+      "fqn": "acme_nexus_analytics.ANALYTICS.STAGING.stg_products",
+      "name": "stg_products",
+      "score": 5.2,
+      "owner": null,
+      "tier": "Bronze",
+      "description": "[dbt] Staging products - standardized product catalog",
+      "column_count": 8,
+      "row_count": null,
+      "test_count": 0,
+      "sandbox_url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_products"
+    }
+  ],
+  "heal_actions": [],
+  "citations": [
+    {
+      "n": 1,
+      "label": "Domain: acme_nexus_analytics.ANALYTICS",
+      "url": "https://sandbox.open-metadata.org/database/acme_nexus_analytics.ANALYTICS"
+    },
+    {
+      "n": 2,
+      "label": "acme_nexus_analytics.ANALYTICS.MARTS.fact_orders",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.fact_orders"
+    },
+    {
+      "n": 3,
+      "label": "acme_nexus_analytics.ANALYTICS.MARTS.dim_products",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.dim_products"
+    },
+    {
+      "n": 4,
+      "label": "acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics"
+    },
+    {
+      "n": 5,
+      "label": "acme_nexus_analytics.ANALYTICS.MARTS.dim_customers",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.MARTS.dim_customers"
+    },
+    {
+      "n": 6,
+      "label": "acme_nexus_analytics.ANALYTICS.STAGING.stg_orders",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_orders"
+    },
+    {
+      "n": 7,
+      "label": "acme_nexus_analytics.ANALYTICS.STAGING.stg_customers",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_customers"
+    },
+    {
+      "n": 8,
+      "label": "acme_nexus_analytics.ANALYTICS.METRICS.product_performance",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.METRICS.product_performance"
+    },
+    {
+      "n": 9,
+      "label": "acme_nexus_analytics.ANALYTICS.STAGING.stg_products",
+      "url": "https://sandbox.open-metadata.org/table/acme_nexus_analytics.ANALYTICS.STAGING.stg_products"
+    }
+  ],
+  "sandbox_url": "https://sandbox.open-metadata.org/database/acme_nexus_analytics.ANALYTICS",
+  "generated_at": "2026-04-26T06:05:32.896817"
+}

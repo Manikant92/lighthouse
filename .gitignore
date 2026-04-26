@@ -1,0 +1,39 @@
+# env / secrets
+.env
+.env.local
+.env.*.local
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# uv
+.uv/
+
+# node
+node_modules/
+.next/
+out/
+.turbo/
+.pnpm-store/
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# diskcache
+.cache/
+**/cache/
+
+# captured fixtures: keep checked in but ignore raw exploration dumps
+demo_mode/fixtures/raw_exploration/

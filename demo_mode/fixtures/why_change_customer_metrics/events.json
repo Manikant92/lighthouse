@@ -1,0 +1,141 @@
+[
+  {
+    "step_id": "resolve",
+    "title": "Resolving target table  acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:04:54.862040",
+    "payload": null
+  },
+  {
+    "step_id": "resolve",
+    "title": "Loaded customer_metrics (7 cols, owner: shailesh.parmar)",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:04:56.125719",
+    "payload": null
+  },
+  {
+    "step_id": "lineage",
+    "title": "Walking lineage upstream (depth 3)\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:04:56.125768",
+    "payload": null
+  },
+  {
+    "step_id": "lineage",
+    "title": "Found 9 upstream tables across 10 edges",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:04:56.399423",
+    "payload": {
+      "upstream_count": 9
+    }
+  },
+  {
+    "step_id": "enrich",
+    "title": "Fetching ownership + tags for each hop\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:04:56.399501",
+    "payload": null
+  },
+  {
+    "step_id": "enrich",
+    "title": "Enriched metadata for 10 tables",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:04:59.233861",
+    "payload": null
+  },
+  {
+    "step_id": "profile",
+    "title": "Pulling profiling history (last 14 days)\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:04:59.234017",
+    "payload": null
+  },
+  {
+    "step_id": "profile",
+    "title": "No profile history present in sandbox \u2014 falling back to DQ status + lineage structure",
+    "detail": null,
+    "status": "warn",
+    "timestamp": "2026-04-26T06:05:01.912390",
+    "payload": {
+      "profile_points": 0
+    }
+  },
+  {
+    "step_id": "dq",
+    "title": "Pulling data-quality test status\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:01.912448",
+    "payload": null
+  },
+  {
+    "step_id": "dq",
+    "title": "Found 7 DQ tests across the upstream path; 7 anomalous",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:03.128203",
+    "payload": {
+      "total_tests": 7,
+      "anomalies": 7
+    }
+  },
+  {
+    "step_id": "rank",
+    "title": "Scoring anomalies (recency \u00d7 severity \u00d7 1/hop)\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:03.128253",
+    "payload": null
+  },
+  {
+    "step_id": "rank",
+    "title": "Top suspect: dim_customers (score=0.27, hop=1)",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:03.128345",
+    "payload": {
+      "top_score": 0.27
+    }
+  },
+  {
+    "step_id": "synth",
+    "title": "Asking gpt-4o for ranked explanation\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:03.128375",
+    "payload": null
+  },
+  {
+    "step_id": "synth",
+    "title": "Synthesis complete",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:09.567118",
+    "payload": null
+  },
+  {
+    "step_id": "heal",
+    "title": "Synthesizing one-click remediation actions\u2026",
+    "detail": null,
+    "status": "start",
+    "timestamp": "2026-04-26T06:05:09.567525",
+    "payload": null
+  },
+  {
+    "step_id": "heal",
+    "title": "Suggested 6 remediation action(s)",
+    "detail": null,
+    "status": "ok",
+    "timestamp": "2026-04-26T06:05:10.631212",
+    "payload": {
+      "count": 6
+    }
+  }
+]

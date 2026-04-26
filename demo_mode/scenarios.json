@@ -1,0 +1,26 @@
+[
+  {
+    "id": "why_change_customer_metrics",
+    "type": "why-change",
+    "title": "Why did customer_metrics drift?",
+    "caption": "Walking lineage upstream from a Tier-1 customer-metric mart table, scoring each hop by recency \u00d7 DQ severity \u00d7 1/hop.",
+    "entity_fqn": "acme_nexus_analytics.ANALYTICS.METRICS.customer_metrics",
+    "fixture_path": "demo_mode/fixtures/why_change_customer_metrics"
+  },
+  {
+    "id": "blast_radius_fact_orders",
+    "type": "blast-radius",
+    "title": "What breaks if I change fact_orders?",
+    "caption": "Walking lineage downstream from the orders fact table, classifying impacted entities and grouping by owner.",
+    "entity_fqn": "acme_nexus_analytics.ANALYTICS.MARTS.fact_orders",
+    "fixture_path": "demo_mode/fixtures/blast_radius_fact_orders"
+  },
+  {
+    "id": "onboard_me_analytics",
+    "type": "onboard",
+    "title": "Onboard me to the ANALYTICS domain",
+    "caption": "Discovering and ranking the top tables in the analytics database, with footnoted citations to the live sandbox.",
+    "entity_fqn": "acme_nexus_analytics.ANALYTICS",
+    "fixture_path": "demo_mode/fixtures/onboard_me_analytics"
+  }
+]
